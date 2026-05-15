@@ -1,0 +1,1102 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600&display=swap');
+
+:root {
+  --bg: #ffffff;
+  --surface: #fdfaf7;
+  --text: #1f2937;
+  --muted: #6b7280;
+  /* --primary: #d977a3;
+  --primary-weak: #fde2ef; */
+  --primary: #d4a373;
+  --primary-weak: #c5a86a;
+  --accent: #fbcfe8;
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, .08);
+  --container: 1200px;
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1d1f24;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #f472b6;
+  --primary-weak: #3b2131;
+  --accent: #9d174d;
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.6 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  /* font-family: 'Playfair Display', serif; */
+  line-height: 1.2;
+  margin: 0 0 .5em
+}
+
+h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+p {
+  margin: .25em 0 1em
+}
+
+a {
+  color: inherit
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 20px;
+  padding: 0 32px;
+}
+
+@media(max-width:900px){
+  .container { padding: 0 20px; }
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+@media(max-width:950px) {
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr
+  }
+}
+
+.header {
+  position: sticky;
+  top: 25px;
+  z-index: 50;
+  background: rgba(255, 255, 255, .85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+[data-theme="dark"] .header {
+  background: rgba(18, 18, 18, .85);
+  border-bottom-color: #262a33;
+}
+
+.logo {
+  max-height: 60px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+/* === MENU (final clean version) === */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu a {
+  display: block;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+.menu a.active,
+.menu a:hover {
+  background: var(--primary-weak);
+  /* color: var(--primary); */
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 20px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+
+[data-theme="dark"] .menu-toggle {
+  background: #1d1f24;
+  border-color: #262a33;
+  color: #e5e7eb;
+}
+
+@media (max-width: 1024px) {
+  header {
+    position: relative;
+  }
+
+  .menu {
+    display: none; 
+    position: absolute;
+    top: 60px;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--surface);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    z-index: 1000;
+  }
+
+  .menu[data-open="true"] {
+    display: flex;
+  }
+
+  .menu a,
+  .menu button {
+    width: 100%;
+    padding: 12px 20px;
+    text-align: left;
+    border: none;
+    margin: 0;
+  }
+
+  .menu a + a,
+  .menu a + button,
+  .menu button + a {
+    border-top: 1px solid #eee;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+section.contact {
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 16px;
+}
+
+[data-theme="dark"] .rsv {
+  color: black;
+}
+
+.notice,
+.alert,
+.success {
+  display: block;
+  margin: 0 0 12px 0;
+}
+
+/* _______________HERO INICIO */
+
+/* Clase base para las flores decorativas */
+.deco-flower {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none; /* Para que no interfiera si alguien intenta hacer click cerca */
+    opacity: 0.6; /* Un toque sutil */
+    filter: sepia(0.2); /* Para igualar los tonos crema de tu diseño */
+}
+
+/* Flor que sale de la derecha (como en tu referencia) */
+.flower-right {
+    bottom: 0;
+    right: -50px;/* Sale un poco de la pantalla */
+    width: 150px;
+}
+
+/* Flor para el Hero (opcional, arriba a la izquierda) */
+.flower-top-left {
+    top: -30px;
+    left: -30px;
+    width: 200px;
+    transform: rotate(15deg);
+}
+
+.hero-split {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* background-color: #fdfaf7; */
+    background-color: var(--surface);
+    padding: 100px 20px 60px 20px; /* Un poco más de padding arriba por el nav */
+}
+
+.container-hero {
+    display: grid;
+    /* Dividimos en dos columnas exactas en desktop */
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Contenedor de la Máscara */
+.hero-image-side {
+    display: flex;
+    justify-content: center;
+}
+
+.image-mask {
+    width: 100%;
+    max-width: 450px;
+    height: 550px; /* Altura fija para que no colapse */
+    border: 15px solid #e2d1b9; /* Borde crema/dorado */
+    border-radius: 250px 250px 0 0; /* Forma de arco elegante si el clip-path falla */
+    overflow: hidden;
+    position: relative;
+    box-shadow: 20px 20px 0px rgba(226, 209, 185, 0.2); /* Sombra decorativa */
+}
+
+.image-mask img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Esto es vital para que la foto no se estire */
+}
+
+/* Lado del Texto */
+.hero-text-side {
+    text-align: left; /* Alineado a la izquierda para contraste */
+    padding-left: 20px;
+}
+
+#dyn-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    /* color: #bfa37e; */
+    color: var(--primary);
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+/* Responsive: En móvil una columna */
+@media (max-width: 991px) {
+    .container-hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .hero-text-side {
+        text-align: center;
+        padding-left: 0;
+    }
+    .image-mask {
+        height: 400px;
+    }
+}
+/* _______________HERO FIN */
+
+.section {
+  padding: 64px 24px 0 34px;
+}
+section{
+  position: relative;
+  overflow: hidden;
+}
+
+.section-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding:0 20px;
+}
+@media(max-width:900px){
+  .section,
+  .our-story,
+  .countdown-section,
+  .timeline,
+  .contact {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 18px
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden
+}
+
+[data-theme="dark"] .card {
+  background: #1d1f24
+}
+
+.btn {
+  display: inline-block;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: var(--shadow);
+  transition: .2s transform
+}
+
+.btn:hover {
+  transform: translateY(-1px)
+}
+
+.btn-outline {
+  font-weight: 500;
+  line-height: 150%;
+  padding: clamp(10px, 0.83vw, 20px) clamp(20px, 1.66vw, 40px);
+  border: 0;
+  align-items: center;
+  transition: 0.4s ease-in-out;
+  background-color: var(--primary);
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* -----------------FOOTER */
+.footer {
+  background-color: #fcf8f8; /* Un tono crema/rosa casi blanco */
+  padding: 60px 0 20px;
+  border-top: 1px solid #eee;
+  color: #555; /* Texto gris suave, no negro puro */
+  text-align: center;
+}
+
+.footer .cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer h3, .footer h4 {
+  font-family: 'Cormorant Garamond', serif; /* O la que uses en el banner */
+  color: var(--primary); /* El color acento de tu plantilla */
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #777;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* -----------------FIN FOOTER */
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: inherit
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background: #111;
+  border-color: #262a33
+}
+
+label {
+  font-weight: 600
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #e9d5ff;
+  border-color: #e9d5ff
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+.table th,
+.table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left
+}
+
+.table th {
+  font-size: 13px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: .06em
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .6s ease, transform .6s ease
+}
+
+.fade-in.is-visible {
+  opacity: 1;
+  transform: none
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .85);
+  align-items: center;
+  justify-content: center;
+  z-index: 100
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .6)
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--surface)
+}
+
+.slider-track {
+  display: flex;
+  transition: transform .45s ease
+}
+
+.slider-item {
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+}
+
+.slider-item .pad {
+  padding: 16px;
+}
+
+.slider-nav {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px
+}
+
+.slider-nav button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 0;
+  background: #d1d5db;
+  cursor: pointer
+}
+
+.slider-nav button[aria-current="true"] {
+  background: var(--primary)
+}
+
+.countdown-section {
+  padding: 80px 20px;
+  background: radial-gradient(circle at top, rgba(var(--primary-rgb), 0.05) 0%, #fff 70%);
+  text-align: center;
+}
+
+.countdown-modern {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+/* Círculos del contador */
+.countdown-modern {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.countdown-modern div {
+    background: #fff;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; /* Círculos perfectos */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    border: 1px solid var(--primary-weak);
+    transition: transform 0.3s ease;
+}
+
+.countdown-modern div:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+/* El número dentro del span */
+.countdown-modern div span {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+    line-height: 1;
+}
+
+/* La etiqueta (Días, Hrs, etc) desde el data-label */
+.countdown-modern div::after {
+    content: attr(data-label);
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+/* Botón de calendario mejorado */
+.calendar-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 24px;
+  background-color: transparent;
+  border: 1.5px solid var(--primary);
+  color: var(--primary);
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.calendar-btn:hover {
+  background-color: var(--primary);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .countdown-modern div {
+    width: 70px;
+    height: 70px;
+  }
+  .countdown-modern div span {
+    font-size: 22px;
+  }
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e5e7eb
+}
+
+.accordion-header {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 700
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .3s ease;
+  padding: 0
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 220px;
+  padding: 12px 0
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+/* __________ITINERARIO MODERNO */
+.itinerario {
+    background-color: var(--primary-weak); /* El tono dorado/arena de la imagen */
+    padding: 80px 20px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.title-gold {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 50px;
+}
+
+/* La Card */
+.timeline-card {
+    background: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente */
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Borde blanco sutil */
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.timeline-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Burbuja de Hora */
+.time-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.event-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin: 10px 0;
+}
+
+.event-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* Iconos decorativos (opcional con FontAwesome) */
+.event-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.flower-itinerary {
+    position: absolute;
+    bottom: -50px;
+    left: -50px;
+    width: 300px;
+    opacity: 0.3;
+    filter: brightness(0) invert(1); /* La hace blanca */
+}
+
+/* __________ITINERARIO MODERNO FIN*/
+
+
+.testimonials .card {
+  text-align: center;
+  padding: 30px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.testimonial-avatar {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid var(--primary);
+}
+
+.testimonials h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.testimonials .author {
+  display: block;
+  margin-top: 10px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.our-story {
+  background: linear-gradient(135deg, var(--primary-weak), #fff);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 60px 24px 0 24px; 
+  margin-top: 40px;
+}
+
+.our-story .grid {
+  align-items: center;
+  gap: 40px;
+}
+.our-story-image{
+  padding: 0 24px;
+}
+.our-story img {
+  width: 100%;
+  box-shadow: none;
+}
+
+.our-story p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: var(--text);
+  padding: 0 20px;
+}
+
+.our-story strong {
+  color: var(--primary);
+}
+
+.our-story .btn {
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.faq .accordion-item {
+  border: 1px solid var(--primary-weak);
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  background: var(--surface);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text);
+  transition: background .3s;
+}
+
+.accordion-header:hover {
+  background: var(--primary-weak);
+}
+
+.accordion-header .icon {
+  font-size: 20px;
+  transition: transform .3s;
+}
+
+.accordion-header.active .icon {
+  transform: rotate(45deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  background: #fff;
+  transition: max-height .4s ease, padding .3s ease;
+}
+
+.accordion-content p {
+  margin: 15px 0;
+}
+
+.accordion-item.open .accordion-content {
+  max-height: 200px;
+  padding: 15px 20px;
+}
+
+.components .intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.component-card {
+  transition: transform .3s, box-shadow .3s;
+  padding: 10px;
+}
+
+.component-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+.btn-small {
+  font-size: 14px;
+  padding: 6px 12px;
+}
+
+.notice,
+.alert,
+.success {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.notice {
+  border-left: 4px solid var(--primary);
+  background: #fde2ef;
+}
+
+.alert {
+  border-left: 4px solid #dc2626;
+  background: #fee2e2;
+}
+
+.success {
+  border-left: 4px solid #28e584;
+  background: #d1fae5;
+}
+
+section.contact {
+  background-image: url("../img/placeholders/contact-bg.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 60px 24px 24px 24px;
+  margin-top: 40px;
+  border-radius: var(--radius);
+}
+
+.contact .form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--primary);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 14px;
+  border: 1px solid var(--primary-weak);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(217, 119, 163, 0.25);
+}
+
+.form button.btn {
+  width: 100%;
+  font-size: 18px;
+  padding: 14px;
+}
+
+/* === TM Review Fixes v1.1 === */
+.section {
+  padding: 80px 0;
+}
+
+.header .container.nav {
+  padding: 16px 20px;
+}
+
+
+/* --- SECCIÓN MESA DE REGALOS --- */
+#regalos {
+  background-color: #fdfaf7; /* Un tono crema suave para contrastar */
+  padding: 80px 0;
+}
+
+#regalos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+/* Tarjeta de regalo individual */
+.gift-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0e6d9; /* Borde sutil en tono arena */
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(181, 146, 98, 0.15); /* Sombra dorada suave al hover */
+}
+
+/* Color dorado/café para los iconos */
+.color-gold {
+  color: #b59262; /* Ajusta a tu color principal de marca */
+}
+
+/* Tipografía de las tarjetas */
+.gift-card h5 {
+  margin-bottom: 15px;
+  color: #4a4a4a;
+  letter-spacing: 1px;
+}
+
+.gift-card p {
+  color: #777;
+  line-height: 1.4;
+}
+
+/* Botón personalizado para Amazon/Liverpool */
+.btn-regalo {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background-color: #b59262;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+}
+
+.btn-regalo:hover {
+  background-color: #8e714a;
+  box-shadow: 0 4px 12px rgba(181, 146, 98, 0.3);
+}
+
+/* Ajustes para textos pequeños (CLABE y Titular) */
+.gift-card .small {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}

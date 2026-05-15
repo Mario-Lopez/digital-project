@@ -1,0 +1,76 @@
+{
+    "nav_items": [
+        { "label": "Inicio", "url": "index.html" },
+        { "label": "Sobre nosotros", "url": "#about" },
+        { "label": "Nuestra historia", "url": "#story" },
+        { "label": "Galería", "url": "#gallery" },
+        { "label": "Momentos de la boda", "url": "moments/" }
+    ],
+    "sec_hero": {
+        "novio": "William",
+        "novia": "Amelia",
+        "fecha_display": "10 . 03 . 2026",
+        "descripcion": "Lorem ipsum dolor sit amet consectetur. Mauris amet ultrices aliquet arcu.",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/banner-image-1.png"
+    },
+    "sec_pareja": {
+        "novio": {
+            "nombre": "William John",
+            "descripcion": "Lorem ipsum dolor sit amet consectetur. Egestas consequat molestie nibh.",
+            "foto": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/about-image-1.png"
+        },
+        "novia": {
+            "nombre": "Amelia Alex",
+            "descripcion": "Lorem ipsum dolor sit amet consectetur. Egestas consequat molestie nibh.",
+            "foto": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/about-image-2.png"
+        },
+        "img": ""
+    },
+    "sec_cuenta_regresiva": {
+        "fecha": "Martes 12 de Mayo, 2026",
+        "cuenta_regresiva": "2026/05/12 14:00:00",
+        "lugar": "Clark Hall Main Bolouward, London",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/sale-banner.png"
+    },
+    "sec_historia": [
+        {
+        "titulo": "Primera vez que nos conocimos",
+        "fecha": "10 de Enero, 2022",
+        "descripcion": "Lorem ipsum dolor sit amet consectetur. Egestas consequat molestie nibh. Elementum matti.",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/story-1.png"
+        },
+        {
+        "titulo": "Nuestra primera cita",
+        "fecha": "14 de Febrero, 2022",
+        "descripcion": "Lorem ipsum dolor sit amet consectetur. Egestas consequat molestie nibh. Elementum matti.",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/story-2.png"
+        }
+    ],
+    "sec_galeria_destacada": [
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-1.png",
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-2.png",
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-3.png",
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-4.png",
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-5.png",
+        "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/gm-7.png"
+    ],
+    "sec_ceremonia": {
+        "fecha": "Domingo 10 de Enero, 2026",
+        "horario": "2:00 PM - 4:00 PM",
+        "telefono": "+01 234 456 789",
+        "lugar": "Clark Hall Main Bolouward, London",
+        "mapa_link": "https://maps.app.goo.gl/XMbCVaKGB2Qw8g2i7",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/inner-banner.png"
+    },
+    "email_config": {
+        "public_key": "ssmqoTj_7vhfcxsBt",
+        "service_id": "service_8ityic9",
+        "template_id": "template_vnujaw2",
+        "limite_rsvp": "15 de Octubre, 2026",
+        "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/contact-bg.png"
+    },
+    "footer": {
+        "mensaje": "¡Te esperamos!",
+        "copyright": "@2026 Todos los derechos reservados. Mirai Digital Studio"
+    }
+}

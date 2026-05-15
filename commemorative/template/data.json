@@ -1,0 +1,62 @@
+{
+  "config": {
+    "nombre_completo": "Juan Roberto Salazar Castañeda",
+    "color_tema": "#5C6773",
+    "musica_fondo": "assets/music/melodia_suave.mp3"
+  },
+  "hero": {
+    "frase_principal": "En Memoria de una Vida Extraordinaria",
+    "nombre": "Juan Roberto Salazar Castañeda",
+    "fechas": "19 de Abril, 2006 — 8 de Enero, 2026",
+    "frase_despedida": "Su luz seguirá brillando en nuestros corazones para siempre.",
+    "foto_principal": "https://pub-ef8f4508b2374e7c98a6684ecddcf385.r2.dev/juan_roberto/roberto.jpg"
+  },
+  "linea_de_vida": {
+    "titulo": "Un Viaje Extraordinario",
+    "hitos": [
+        {
+            "año": "2006",
+            "evento": "El comienzo de una historia",
+            "descripcion": "Juan Roberto nace en Gómez Palacio, Durango, marcando el inicio de una vida llena de luz."
+        },
+        {
+            "año": "1975",
+            "evento": "Un nuevo capítulo profesional",
+            "descripcion": "Se gradúa como Ingeniero, demostrando siempre su pasión por aprender."
+        },
+        {
+            "año": "1982",
+            "evento": "Formando un hogar",
+            "descripcion": "Contrae matrimonio y comienza el proyecto más importante de su vida: su familia."
+        }
+    ]
+  },
+  "itinerario": {
+    "titulo": "Servicios Conmemorativos",
+    "mensaje": "Invitamos a familiares y amigos a acompañarnos en estos momentos de despedida.",
+    "eventos": [
+      {
+        "hora": "10:00 AM",
+        "evento": "Misa de Cuerpo Presente",
+        "lugar": "Parroquia de la Encarnación",
+        "fecha": "Sábado, 10 de Enero, 2026",
+        "icon": "fas fa-church"
+      },
+      {
+        "hora": "12:00 PM",
+        "evento": "Servicio de Sepelio",
+        "lugar": "Panteón Municipal de la Laguna",
+        "fecha": "Sábado, 10 de Enero, 2026",
+        "icon": "fas fa-cross"
+      }
+    ]
+  },
+  "galeria": [
+    { "url": "https://pub-ef8f4508b2374e7c98a6684ecddcf385.r2.dev/juan_roberto/roberto.jpg", "descripcion": "Su sonrisa característica" },
+    { "url": "https://pub-ba67e4af44ec464db78b7a5f614938b7.r2.dev/vPsicologia/template/perfil.webp", "descripcion": "Disfrutando de la naturaleza" }
+  ],
+  "contacto": {
+    "whatsapp_pesame": "8710000000",
+    "mapa_embed": "https://www.google.com/maps/embed?..."
+  }
+}

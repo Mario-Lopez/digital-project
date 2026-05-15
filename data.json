@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "name": "Bodas",
+      "templates": [
+        {
+          "id": "v-basic-wedding",
+          "title": "vBasic Wedding",
+          "description": "Diseño limpio y minimalista. La opción ideal para una invitación rápida, elegante y efectiva.",
+          "tag": "Económica",
+          "isPremium": false,
+          "url_demo": "weddings/vBasic/template/",
+          "img_preview": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/demo.png"
+        },
+        {
+          "id": "v-premium-wedding",
+          "title": "vPremium Luxury",
+          "description": "Nuestra joya de la corona. Galería dinámica, animaciones de entrada y una estética de alta gama.",
+          "tag": "Premium",
+          "isPremium": true,
+          "url_demo": "weddings/vPremium/template/",
+          "img_preview": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vPremium/template/demo.png"
+        }
+      ]
+    },
+    {
+      "name": "Negocios",
+      "templates": [
+        {
+          "id": "v-psicologia-business",
+          "title": "vPsicología",
+          "description": "Diseño profesional y cálido, ideal para consultorios psicológicos que buscan transmitir confianza y cercanía.",
+          "tag": "Psicología",
+          "isPremium": false,
+          "url_demo": "business/vPsicologia/template/",
+          "img_preview": "https://pub-ba67e4af44ec464db78b7a5f614938b7.r2.dev/vPsicologia/template/demo.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Title & Description -->
+        <title>Invitation / RSVP — Luminis Wedding</title>
+        <meta name="description" content="Get in touch or send your RSVP through the elegant invitation form of the Luminis Wedding HTML template. Fully functional PHP mail integration included.">
+        <!-- Open Graph / Facebook -->
+        <meta property="og:title" content="Invitation / RSVP — Luminis Wedding">
+        <meta property="og:description" content="Get in touch or send your RSVP through the elegant invitation form of the Luminis Wedding HTML template. Fully functional PHP mail integration included.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://jh-devs.cz/live/template/luminis-wedding/template/invitation.html">
+        <meta property="og:image" content="../../template/assets/img/promo/main-1600x1000.png">
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Invitation / RSVP — Luminis Wedding">
+        <meta name="twitter:description" content="Get in touch or send your RSVP through the elegant invitation form of the Luminis Wedding HTML template. Fully functional PHP mail integration included.">
+        <meta name="twitter:image" content="../../template/assets/img/promo/main-1600x1000.png">
+        <!-- Favicon -->
+        <link rel="icon" href="../../template/assets/img/placeholders/favicon.png">
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="../../template/assets/css/main.css">
+    </head>
+    <body>
+        <header id="header-placeholder"></header>
+
+        <main id="maincontent">
+            <section class="section container fade-in contact">
+                <div class="section-header">
+                    <h2 class="rsv">¡Confirma tu invitación!</h2>
+                </div>
+                <form class="form card pad" method="post" data-validate="contact">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input id="email" name="email" type="email" required placeholder="Tu correo electrónico">
+                    </div>
+                    <div class="form-group">
+                        <label for="attendance">¿Asistirás a la boda?</label>
+                        <select id="attendance" name="attendance" required>
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="Confirmado">Sí, ahí estaré 🎉</option>
+                            <option value="No asistirá">Lo siento, no podré ir 😔</option>
+                        </select>
+                    </div>
+                    <button class="btn" type="submit">💌 Enviar respuesta</button>
+                </form>
+            </section>
+        </main>
+        
+        <footer id="footer-placeholder"></footer>
+
+
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+        <script type="text/javascript">
+        (function(){
+            emailjs.init("ssmqoTj_7vhfcxsBt"); // Reemplaza con tu Public Key de EmailJS
+        })();
+        </script>
+        <script src="../../template/assets/js/main.js"></script>
+        <script src="../../template/assets/js/email.js"></script>
+        <script src="../../template/assets/js/components/header.js"></script>
+        <script src="../../template/assets/js/components/footer.js"></script>
+    </body>
+</html>

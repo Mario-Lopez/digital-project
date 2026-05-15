@@ -1,0 +1,301 @@
+:root {
+    --memorial-dark: #2c2c2c;
+    --memorial-soft: #7D8491;
+    --memorial-bg: #FDFDFD;
+    --memorial-accent: #A5A5A5;
+}
+
+body {
+    background-color: var(--memorial-bg);
+    color: var(--memorial-dark);
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.8;
+}
+
+/* Estilo para el Menú */
+.nav-link {
+    color: var(--memorial-dark) !important;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--memorial-soft) !important;
+}
+
+/* Spinner de carga (opcional pero profesional) */
+.loading-overlay {
+    position: fixed;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(255,255,255,0.8);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 9999;
+}
+
+
+/* Tipografía Premium */
+.playfair-display { font-family: 'Playfair Display', serif; font-size: 2.8rem; }
+.playfair-title { font-family: 'Playfair Display', serif; font-size: 4rem; letter-spacing: 2px; }
+
+/* --- NUEVO HERO v2: ESTILO REFERENCIA --- */
+#hero-memorial-v2 {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: var(--memorial-bg); /* Fondo blanco roto */
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+/* Efecto Parallax para un fondo sutil (Opcional, si el JSON incluye fondo) */
+.hero-bg-parallax {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.1; /* Muy sutil, como en la referencia */
+    z-index: 0;
+}
+
+#hero-memorial-v2 .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Tipografía de gran formato para el nombre */
+.playfair-hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem; /* Tamaño grande, como en la referencia */
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--memorial-dark);
+}
+
+.dates-hero {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--memorial-soft);
+    font-style: italic;
+}
+
+.despedida-text-hero {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.divider-hero {
+    width: 60px;
+    height: 1px;
+    background-color: var(--memorial-accent);
+}
+
+/* Estilo para el Retrato Central */
+.img-frame-hero {
+    display: inline-block;
+    padding: 10px;
+    background: white;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.hero-portrait {
+    border-radius: 0; /* Rectangular para más seriedad */
+}
+
+
+/* --- LÍNEA DE VIDA (TIMELINE) --- */
+.timeline-life-wrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/* La línea vertical central */
+.timeline-life-wrapper::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    background: #e9ecef;
+    transform: translateX(-50%);
+}
+
+.timeline-life-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.timeline-content {
+    width: 45%;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.timeline-life-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.timeline-year {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--memorial-soft);
+    width: 10%;
+    text-align: center;
+    background: var(--memorial-bg);
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .timeline-life-wrapper::before { left: 20px; }
+    .timeline-life-item { flex-direction: row !important; }
+    .timeline-content { width: 85%; }
+    .timeline-year { width: 15%; font-size: 1.2rem; }
+}
+
+/* --- MASONRY GALLERY --- */
+.masonry-gallery {
+    column-count: 3;
+    column-gap: 20px;
+}
+
+.gallery-item {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    filter: grayscale(40%);
+    transition: 0.6s ease;
+}
+
+.gallery-item:hover img { filter: grayscale(0%); }
+.gallery-item:hover { transform: scale(1.03); }
+
+/* --- TIMELINE --- */
+.memorial-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    border-left: 1px solid var(--memorial-accent);
+    padding-left: 40px;
+}
+
+.timeline-item { position: relative; margin-bottom: 50px; }
+.timeline-item i { color: var(--memorial-soft); font-size: 1.2rem; margin-bottom: 10px; display: block; }
+.timeline-item::before {
+    content: ''; position: absolute; left: -46px; top: 10px;
+    width: 12px; height: 12px; background: var(--memorial-soft); border-radius: 50%;
+}
+
+/* --- ANIMACIONES DE SCROLL --- */
+.reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Botón Pésame */
+.btn-pesame {
+    display: inline-block;
+    padding: 18px 45px;
+    border: 1px solid var(--memorial-dark);
+    color: var(--memorial-dark);
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+.btn-pesame:hover { background: var(--memorial-dark); color: white; }
+
+@media (max-width: 768px) {
+    .masonry-gallery { column-count: 1; }
+    .playfair-title { font-size: 2.5rem; }
+}
+/* Responsivo para móviles */
+@media (max-width: 992px) {
+    .playfair-hero-name { font-size: 3rem; }
+    #hero-memorial-v2 { padding: 60px 0; text-align: center; }
+    .divider-hero { margin: 0 auto 20px; }
+}
+
+
+/* ---------------------------------------------------------------------GALLERY.HTML */
+
+/* --- ESTILO DE LA GALERÍA DE RECUERDOS --- */
+.max-width-600 {
+    max-width: 600px;
+    margin: 0 auto; /* Centra el bloque de 600px horizontalmente */
+    text-align: center;
+}
+
+.upload-box {
+    border: 2px dashed var(--memorial-accent);
+    background-color: #ffffff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+#preview-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra las miniaturas */
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Previsualización de imágenes antes de subir */
+#preview-container img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Galería Compartida (Estilo Masonry) */
+#shared-gallery-grid {
+    column-count: 3;
+    column-gap: 20px;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.gallery-item-v2 {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.gallery-item-v2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item-v2:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    #shared-gallery-grid { column-count: 2; }
+}

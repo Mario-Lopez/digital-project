@@ -1,0 +1,91 @@
+{
+  "_________COMENTARIO": "Configuración dinámica del header.",
+  "nav_items": [
+    { "label": "Inicio", "url": "index.html" },
+    { "label": "Galería", "url": "gallery/" }
+  ],
+  "________COMENTARIO": "Información del contenido de la boda, línea de tiempo, historia, FAQ y galería. Esta estructura es solo un ejemplo y puede ser adaptada según las necesidades específicas de cada boda.",
+  "hero": {
+    "nombres": "Anais & Tomas",
+    "img": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/couple.jpg",
+    "fecha": "Domingo, 22 de Noviembre 2026",
+    "lugar": "Iglesia del Casco Antiguo, Torreón, Coahuila",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261123T000000Z%2F20261123T070000Z&details=Quarterly%20planning%20session%20to%20discuss%20goals%2C%20objectives%2C%20and%20key%20initiatives%20for%20the%20upcoming%20quarter.&location=Iglesia&text=Boda%20de%20Tom%20y%20Ana"
+  },
+  "countdown": {
+    "fecha_iso": "2026-11-22T15:00:00",
+    "frase_countdown": "¡No podemos esperar para celebrar contigo!"
+  },
+  "linea_tiempo": [
+    {"hora": "14:00", "evento": "Ceremonia Religiosa"},
+    {"hora": "16:00", "evento": "Cóctel de Bienvenida"},
+    {"hora": "18:00", "evento": "Banquete"},
+    {"hora": "20:00", "evento": "Baile y Fiesta"}
+  ],
+  "historia": {
+    "texto": "Nos conocimos en una cafetería en 2018... Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facilis quos aliquid possimus officiis libero odit magni blanditiis sint fugit quas corporis alias quidem, perspiciatis praesentium a nulla. Maxime, tenetur.\nCorporis mollitia iure amet similique aperiam id assumenda natus.",
+    "imagen": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/story.jpg"
+  },
+  "galeria": [
+    {
+      "id": 1,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g1.jpg",
+      "descripcion": "Descripción de la imagen"
+    },
+    {
+      "id": 2,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g2.jpg",
+      "descripcion": "Descripción de la imagen"
+    },
+    {
+      "id": 3,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g3.jpg",
+      "descripcion": "Descripción de la imagen"
+    },
+    {
+      "id": 4,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g4.jpg",
+      "descripcion": "Descripción de la imagen"
+    },
+    {
+      "id": 5,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g5.jpg",
+      "descripcion": "Descripción de la imagen"
+    },
+    {
+      "id": 6,
+      "url": "https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/g6.jpg",
+      "descripcion": "Descripción de la imagen"
+    }
+  ],
+  "faq": [
+    {"pregunta": "¿Dónde es la ceremonia?", "respuesta": "Iglesia del Casco Antiguo."},
+    {"pregunta": "¿Código de vestimenta?", "respuesta": "Formal / Etiqueta."}
+  ],
+  "mesa_regalos": {
+    "titulo": "Mesa de Regalos",
+    "mensaje": "Tu presencia es nuestro mejor regalo, pero si deseas darnos un detalle, aquí tienes nuestras opciones:",
+    "opciones": [
+        {
+            "tipo": "enlace",
+            "tienda": "Amazon",
+            "url": "https://www.amazon.com/wedding-registry/1234567890",
+            "icono": "fab fa-amazon"
+        },
+        {
+            "tipo": "enlace",
+            "tienda": "Liverpool",
+            "url": "https://mesaderegalos.liverpool.com.mx/evento/123",
+            "icono": "fas fa-shopping-bag"
+        },
+        {
+            "tipo": "efectivo",
+            "tienda": "Depósito Bancario",
+            "banco": "BBVA",
+            "clabe": "0123 4567 8901 2345 67",
+            "titular": "Carlos y Juana",
+            "icono": "fas fa-university"
+        }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Title & Description -->
+    <title>Elegante plantilla para bodas</title>
+    <meta name="description" content="Plantilla elegante y responsiva para bodas y eventos románticos. Incluye galería con lightbox, cuenta regresiva, slider, FAQ y lista de invitados.">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Elegante plantilla para bodas">
+    <meta property="og:description" content="Plantilla elegante y responsiva para bodas y eventos románticos. Incluye galería con lightbox, cuenta regresiva, slider, FAQ y lista de invitados.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jh-devs.cz/luminis-wedding/template">
+    <meta property="og:image" content="assets/img/promo/main-1600x1000.png">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Elegante plantilla para bodas">
+    <meta name="twitter:description" content="Plantilla elegante y responsiva para bodas y eventos románticos. Incluye galería con lightbox, cuenta regresiva, slider, FAQ y lista de invitados.">
+    <meta name="twitter:image" content="../template/assets/img/promo/main-1600x1000.png">
+    <!-- Favicon -->
+    <link rel="icon" href="../template/assets/img/placeholders/favicon.png">
+    <!-- Styles -->
+    <link rel="stylesheet" href="../template/assets/css/main.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header id="header-placeholder"></header>
+
+    <!-- MAIN CONTENT -->
+    <main id="maincontent">
+      <section class="hero-split fade-in">
+        <img src="https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/bg-01.png" class="deco-flower flower-right" alt="decor">
+          <div class="container-hero">
+              <div class="hero-image-side">
+                  <!-- La máscara de corazón/curva se hace por CSS -->
+                  <div class="image-mask">
+                      <img id="dyn-hero-img" src="" alt="Novios">
+                  </div>
+              </div>
+              
+              <div class="hero-text-side">
+                  <span class="kicker">LOVE CAPTURED IN EVERY FRAME</span>
+                  <div class="names-wrapper">
+                      <h1 id="dyn-hero-title">Cargando...</h1>
+                  </div>
+                  <p class="hero-date" id="dyn-hero-date"></p>
+                  <p class="hero-location" id="dyn-hero-location">
+                      <i class="fas fa-map-marker-alt"></i> <span id="dyn-hero-place"></span>
+                  </p>
+                  <div class="hero-buttons">
+                      <a class="btn-outline" href="./gallery/">Ver Galería</a>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+      <section class="section countdown-section fade-in">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="dyn-countdown-title">¡Falta muy poco!</h2>
+          </div>
+          
+          <div class="countdown-outer-wrapper">
+            <div id="dyn-countdown" class="countdown-modern">
+              <!-- El JS inyectará los divs aquí -->
+            </div>
+          </div>
+
+          <div class="countdown-footer">
+            <p class="countdown-note" id="dyn-countdown-note"></p>
+            <a id="dyn-calendar-link" href="#" class="calendar-btn" target="_blank">
+              <i class="far fa-calendar-alt"></i> Agendar en mi calendario
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section itinerario fade-in">
+          <img src="https://pub-9015f9ec51274a9893d7c7ec24830dfe.r2.dev/vBasic/template/flower-text.png" class="deco-flower flower-itinerary" alt="decor">
+
+          <div class="container">
+              <div class="section-header text-center">
+                  <h2 id="dyn-timeline-title" class="title-gold">Itinerario del Gran Día</h2>
+              </div>
+
+              <!-- Contenedor horizontal -->
+              <div id="dyn-timeline" class="timeline-grid">
+                  <!-- Los items se inyectarán aquí -->
+              </div>
+          </div>
+      </section>
+
+      <section class="section container fade-in">
+        <div class="section-header">
+          <h2>Galería</h2>
+          <!-- <span class="badge">Lightbox</span> -->
+        </div>
+        <div id="gallery-container" class="grid grid-3 gallery"></div>
+      </section>
+
+      <section class="section container fade-in faq">
+        <div class="section-header">
+          <h2>Preguntas Frecuentes</h2>
+          <span class="badge">Útil</span>
+        </div>
+        <div class="accordion" id="dyn-faq-container">
+          <p>Cargando información importante...</p>
+        </div>
+      </section>
+
+      <section id="regalos" class="section-padding">
+          <div class="container text-center">
+              <h2 id="dyn-regalos-title" class="font-sec-1">Mesa de Regalos</h2>
+              <p id="dyn-regalos-desc" class="mb-5"></p>
+
+              <!-- Aquí se inyectan las tarjetas -->
+              <div id="regalos-container" class="d-flex flex-wrap justify-content-center gap-4"></div>
+          </div>
+      </section>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="../template/assets/js/main.js"></script>
+    <script src="../template/assets/js/readData.js"></script>
+    <script src="../template/assets/js/components/header.js"></script>
+    <script src="../template/assets/js/components/footer.js"></script>
+  </body>
+</html>

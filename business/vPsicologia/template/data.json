@@ -1,0 +1,44 @@
+{
+  "config": {
+    "color_primario": "#4A90E2",
+    "nombre_negocio": "Consultorio Psicológico Ramos"
+  },
+  "hero": {
+    "titulo": "Tu bienestar emocional es nuestra prioridad",
+    "subtitulo": "Terapia profesional enfocada en ayudarte a encontrar el equilibrio.",
+    "boton_texto": "Agendar Cita",
+    "img_fondo": "https://pub-ba67e4af44ec464db78b7a5f614938b7.r2.dev/vPsicologia/template/perfil.webp"
+  },
+  "sobre_nosotros": {
+    "titulo": "Sobre la Psic. Mariana Ramos",
+    "descripcion": "Egresada de la UAL con más de 10 años de experiencia...",
+    "foto": "https://pub-ba67e4af44ec464db78b7a5f614938b7.r2.dev/vPsicologia/template/perfil.webp"
+  },
+  "servicios": [
+    {
+      "nombre": "Terapia Individual",
+      "detalle": "Enfoque en ansiedad, depresión y crecimiento personal.",
+      "precio": "$600",
+      "icono": "fas fa-user"
+    },
+    {
+      "nombre": "Terapia de Pareja",
+      "detalle": "Mejora la comunicación y resuelve conflictos de raíz.",
+      "precio": "$850",
+      "icono": "fas fa-heart"
+    }
+  ],
+  "testimonios": [
+    {
+      "cliente": "Juan Pérez",
+      "texto": "Excelente atención, me ayudó mucho en un momento difícil."
+    }
+  ],
+    "contacto": {
+        "whatsapp": "8710000000",
+        "email": "contacto@psicramos.com",
+        "direccion": "Av. Morelos 123, Col. Centro, Torreón, Coah.",
+        "horarios": "Lun - Vie: 9:00 AM - 7:00 PM",
+        "mapa_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.123456789!2d-103.456789!3d25.543210!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDMyJzM1LjUiTiAxMDPCsDI3JzI0LjQiVw!5e0!3m2!1ses!2smx!4v1234567890"
+    }
+}
